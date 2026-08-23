@@ -1,56 +1,48 @@
-# 🏧 ATM Machine Simulator (Python)
+# 🏧 ATM Machine
 
-## 📌 Project Overview
+A simple **ATM Machine System built using Python**.
+This beginner-friendly project allows users to log in using a PIN and perform basic banking operations.
 
-The **ATM Machine Simulator** is a beginner-friendly Python console application that simulates the basic operations of an ATM. It allows users to check their account balance, deposit money, withdraw money, and exit the program through a simple menu-driven interface.
+## 🚀 Features
 
-This project is designed to strengthen Python fundamentals such as variables, loops, conditional statements, and user input.
-
----
-
-## ✨ Features
-
-* 💰 Check current account balance
-* ➕ Deposit money
-* ➖ Withdraw money
-* ⚠️ Prevent withdrawal when the balance is insufficient
-* ✅ Validate deposit and withdrawal amounts
-* 🔁 Menu-driven interface that runs until the user exits
-
----
+* 🔐 PIN Login
+* 💰 Check Account Balance
+* 💵 Deposit Money
+* 💸 Withdraw Money
+* ⚠️ Insufficient Balance Checking
+* ❌ Invalid Input Handling
+* 🚪 Exit ATM
 
 ## 🛠️ Technologies Used
 
 * Python 3
 
----
+## 📋 How to Run
 
-## 📚 Concepts Used
-
-* Variables
-* Data Types
-* `input()` and `print()`
-* `if`, `elif`, `else`
-* `while` loop
-* Arithmetic operators
-* Formatted strings (f-strings)
-
----
-
-## ▶️ How to Run
-
-1. Install Python 3 on your computer.
-2. Download or clone this repository.
-3. Open a terminal in the project folder.
-4. Run the program:
+1. Download or clone this repository.
+2. Open the project folder in Command Prompt or VS Code.
+3. Run the Python file:
 
 ```bash
-python atm_machine.py
+python ATM_menu.py
 ```
 
----
+## 💻 How It Works
 
-## 📷 Sample Output
+First, the user creates a PIN:
+
+```text
+Create your 4-digit PIN: 2580
+```
+
+Then the user enters the PIN to log in:
+
+```text
+Enter your PIN to login: 2580
+Login successful!
+```
+
+After successful login, the ATM menu is displayed:
 
 ```text
 ===== ATM MENU =====
@@ -58,26 +50,50 @@ python atm_machine.py
 2. Deposit Money
 3. Withdraw Money
 4. Exit
+```
+
+## 📌 Example
+
+```text
+===== WELCOME TO ATM =====
+
+Create your 4-digit PIN: 2580
+Enter your PIN to login: 2580
+Login successful!
+
+===== ATM MENU =====
+1. Check Balance
+2. Deposit Money
+3. Withdraw Money
+4. Exit
 
 Enter your choice (1-4): 1
-
 Your current balance is ₹1000
 ```
 
----
+## 🎯 Learning Objectives
 
-## 🚀 Future Improvements
+This project helped me practice:
 
-* Add ATM PIN authentication
-* Store transaction history
-* Save balance using file handling
-* Support multiple user accounts
-* Improve the user interface with Tkinter
+* Variables
+* `input()` and `print()`
+* `if-elif-else`
+* `while` loops
+* User authentication using PIN
+* Arithmetic operations
+* Basic error handling
 
----
+## 🔮 Future Improvements
+
+* Add 3 PIN login attempts
+* Add transaction history
+* Add change PIN option
+* Store account information in a file
+* Add multiple user accounts
+* Create a GUI using Tkinter
 
 ## 👩‍💻 Author
 
 **Riddhi Deshmukh**
 
-Learning Python by building beginner-friendly projects and improving programming skills step by step.
+⭐ If you like this project, consider giving the repository a star!
