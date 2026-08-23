@@ -96,4 +96,4 @@ This project helped me practice:
 
 **Riddhi Deshmukh**
 
-⭐ If you like this project, consider giving the repository a star!
+
