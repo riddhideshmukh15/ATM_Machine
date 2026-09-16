@@ -1,99 +1,68 @@
-# 🏧 ATM Machine
+# ATM Machine 🏧
 
-A simple **ATM Machine System built using Python**.
-This beginner-friendly project allows users to log in using a PIN and perform basic banking operations.
+A simple **ATM Machine project built using Python**.
+This project allows users to log in using a PIN and perform basic banking operations.
 
-## 🚀 Features
+## Features
 
-* 🔐 PIN Login
-* 💰 Check Account Balance
-* 💵 Deposit Money
-* 💸 Withdraw Money
-* ⚠️ Insufficient Balance Checking
-* ❌ Invalid Input Handling
-* 🚪 Exit ATM
+* Create a 4-digit PIN
+* PIN login system
+* Check account balance
+* Deposit money
+* Withdraw money
+* Change PIN
+* Validate the new PIN
+* Check insufficient balance
+* Exit the ATM safely
 
-## 🛠️ Technologies Used
+## ATM Menu
 
-* Python 3
+```text
+1. Check Balance
+2. Deposit Money
+3. Withdraw Money
+4. Change PIN
+5. Exit
+```
 
-## 📋 How to Run
+## Technologies Used
 
-1. Download or clone this repository.
-2. Open the project folder in Command Prompt or VS Code.
-3. Run the Python file:
+* Python 3.x
+
+## How to Run
+
+Open the project folder in Command Prompt or Git Bash:
 
 ```bash
-python ATM_menu.py
+cd "D:\Python_learning\ATM"
 ```
 
-## 💻 How It Works
+Run the program:
 
-First, the user creates a PIN:
-
-```text
-Create your 4-digit PIN: 2580
+```bash
+python atm.py
 ```
 
-Then the user enters the PIN to log in:
+> Replace `atm.py` with the actual name of your Python file if it is different.
 
-```text
-Enter your PIN to login: 2580
-Login successful!
-```
+## How It Works
 
-After successful login, the ATM menu is displayed:
+1. The user creates a 4-digit PIN.
+2. The user enters the PIN to log in.
+3. After successful login, the ATM menu is displayed.
+4. The user can check balance, deposit money, withdraw money, or change the PIN.
+5. The program checks whether the new PIN contains exactly 4 digits.
+6. The user can exit the ATM when finished.
 
-```text
-===== ATM MENU =====
-1. Check Balance
-2. Deposit Money
-3. Withdraw Money
-4. Exit
-```
+## Future Improvements
 
-## 📌 Example
+* Transaction history
+* Limited PIN attempts
+* Mini statement
+* Account holder name
+* Multiple user accounts
+* Receipt generation
 
-```text
-===== WELCOME TO ATM =====
-
-Create your 4-digit PIN: 2580
-Enter your PIN to login: 2580
-Login successful!
-
-===== ATM MENU =====
-1. Check Balance
-2. Deposit Money
-3. Withdraw Money
-4. Exit
-
-Enter your choice (1-4): 1
-Your current balance is ₹1000
-```
-
-## 🎯 Learning Objectives
-
-This project helped me practice:
-
-* Variables
-* `input()` and `print()`
-* `if-elif-else`
-* `while` loops
-* User authentication using PIN
-* Arithmetic operations
-* Basic error handling
-
-## 🔮 Future Improvements
-
-* Add 3 PIN login attempts
-* Add transaction history
-* Add change PIN option
-* Store account information in a file
-* Add multiple user accounts
-* Create a GUI using Tkinter
-
-## 👩‍💻 Author
+## Author
 
 **Riddhi Deshmukh**
-
-
