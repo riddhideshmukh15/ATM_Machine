@@ -30,7 +30,7 @@ The ATM Management System is a beginner-friendly Python project that simulates b
 - Input and Output
 - If-Else Statements
 - While Loops
-- Break Statement
+- Break Statements
 - String Methods (`isdigit()`)
 - Arithmetic Operators
 - Conditional Logic
