@@ -1,68 +1,42 @@
-# ATM Machine 🏧
+# 🏧 ATM Management System
 
-A simple **ATM Machine project built using Python**.
-This project allows users to log in using a PIN and perform basic banking operations.
+## 📌 About the Project
+The ATM Management System is a beginner-friendly Python project that simulates basic ATM operations. It allows users to create a secure 4-digit PIN, log in, check their account balance, deposit money, withdraw money, and change their PIN.
 
-## Features
+## ✨ Features
+- **PIN Creation:** Create a 4-digit numeric PIN.
+- **PIN Validation:** Ensures the PIN contains exactly 4 digits.
+- **Limited Login Attempts:** Allows only 3 login attempts.
+- **Check Balance:** View the current account balance.
+- **Deposit Money:** Add money to the account.
+- **Withdraw Money:** Withdraw money with balance validation.
+- **Change PIN:** Update the existing PIN securely.
+- **Exit:** Safely exit the ATM system.
 
-* Create a 4-digit PIN
-* PIN login system
-* Check account balance
-* Deposit money
-* Withdraw money
-* Change PIN
-* Validate the new PIN
-* Check insufficient balance
-* Exit the ATM safely
+## 🛠️ Technologies Used
+- Python 3
+- VS Code
 
-## ATM Menu
+## ▶️ How to Run
+1. Download or clone this repository.
+2. Open the project folder in VS Code.
+3. Run the Python file.
+4. Create your 4-digit PIN.
+5. Enter your PIN to log in.
+6. Select an option from the ATM menu.
 
-```text
-1. Check Balance
-2. Deposit Money
-3. Withdraw Money
-4. Change PIN
-5. Exit
-```
+## 📚 Concepts Used
+- Variables and Data Types
+- Input and Output
+- If-Else Statements
+- While Loops
+- Break Statement
+- String Methods (`isdigit()`)
+- Arithmetic Operators
+- Conditional Logic
 
-## Technologies Used
+## 🎯 Learning Outcome
+This project helped me understand loops, conditional statements, input validation, and how to implement basic ATM operations using Python.
 
-* Python 3.x
-
-## How to Run
-
-Open the project folder in Command Prompt or Git Bash:
-
-```bash
-cd "D:\Python_learning\ATM"
-```
-
-Run the program:
-
-```bash
-python atm.py
-```
-
-> Replace `atm.py` with the actual name of your Python file if it is different.
-
-## How It Works
-
-1. The user creates a 4-digit PIN.
-2. The user enters the PIN to log in.
-3. After successful login, the ATM menu is displayed.
-4. The user can check balance, deposit money, withdraw money, or change the PIN.
-5. The program checks whether the new PIN contains exactly 4 digits.
-6. The user can exit the ATM when finished.
-
-## Future Improvements
-
-* Transaction history
-* Limited PIN attempts
-* Mini statement
-* Account holder name
-* Multiple user accounts
-* Receipt generation
-
-## Author
-
+## 👩‍💻 Author
 **Riddhi Deshmukh**
