@@ -2,11 +2,38 @@
 balance = 1000
 
 print("===== WELCOME TO ATM =====")
-pin = input("Create your 4-digit PIN: ")
-entered_pin = input("Enter your PIN to login: ")
 
-if entered_pin == pin:
-    print("Login successful!")
+
+while True:
+    pin = input("Create your 4-digit PIN: ")
+
+    if len(pin) == 4 and pin.isdigit():
+        break
+    else:
+        print("Invalid PIN! Enter exactly 4 digits.")
+
+
+attempts = 3
+logged_in = False
+
+while attempts > 0:
+    entered_pin = input("Enter your PIN to login: ")
+
+    if entered_pin == pin:
+        print("Login successful!")
+        logged_in = True
+        break
+    else:
+        attempts -= 1
+        print("Incorrect PIN!")
+
+        if attempts > 0:
+            print(f"You have {attempts} attempts remaining.")
+        else:
+            print("Too many incorrect attempts!")
+            print("Access denied.")
+
+if logged_in:
 
     while True:
 
@@ -43,7 +70,6 @@ if entered_pin == pin:
                 print(f"Remaining balance: ₹{balance}")
 
         elif choice == "4":
-            # Change PIN
             old_pin = input("Enter your current PIN: ")
 
             if old_pin == pin:
@@ -68,7 +94,3 @@ if entered_pin == pin:
 
         else:
             print("Invalid choice! Please enter 1 to 5.")
-
-else:
-    print("Incorrect PIN!")
-    print("Access denied.")
